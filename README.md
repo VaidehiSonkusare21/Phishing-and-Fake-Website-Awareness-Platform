@@ -2,10 +2,6 @@
 **Problem:** people lose money and accounts because they cannot tell fake pages and messages from genuine ones.
 **Solution:** learn by practising safely: compare, check links, take a quiz, run a login drill.
 
-## Run (Node.js 18 or newer)
-    npm start
-Open http://localhost:3000 (do not use Live Server for this version).
-
 ## Google reputation check (optional)
 Create an API key with Safe Browsing enabled in Google Cloud Console, then set it before starting.
 - PowerShell: `$env:SAFE_BROWSING_KEY="your-key"; npm start`
